@@ -2,34 +2,34 @@
   "version": "2.0",
   "schema_version": "v0",
   "classifier_version": "v0",
-  "generated_at": "2026-12-14T20:32:04.369938+00:00",
+  "generated_at": "2026-12-15T17:43:02.467501+00:00",
   "totals": {
-    "all_records": 726614
+    "all_records": 728805
   },
   "summary": {
     "claude": {
       "this_week_label": "2026-W51",
       "this_week": {
-        "all_mentions": 393,
-        "complaints": 36,
-        "rate": 0.0916,
+        "all_mentions": 1061,
+        "complaints": 86,
+        "rate": 0.0811,
         "by_source": {
           "hn": {
-            "all_mentions": 200,
-            "complaints": 13,
-            "rate": 0.065
+            "all_mentions": 425,
+            "complaints": 30,
+            "rate": 0.0706
           },
           "reddit": {
-            "all_mentions": 193,
-            "complaints": 23,
-            "rate": 0.1192
+            "all_mentions": 636,
+            "complaints": 56,
+            "rate": 0.0881
           }
         }
       },
       "last_week": {
-        "all_mentions": 5747,
-        "complaints": 519,
-        "rate": 0.0903,
+        "all_mentions": 5760,
+        "complaints": 523,
+        "rate": 0.0908,
         "by_source": {
           "hn": {
             "all_mentions": 2677,
@@ -37,37 +37,37 @@
             "rate": 0.0814
           },
           "reddit": {
-            "all_mentions": 3070,
-            "complaints": 301,
-            "rate": 0.098
+            "all_mentions": 3083,
+            "complaints": 305,
+            "rate": 0.0989
           }
         }
       },
-      "delta_pts": 0.1
+      "delta_pts": -1.0
     },
     "openai": {
       "this_week_label": "2026-W51",
       "this_week": {
-        "all_mentions": 282,
-        "complaints": 28,
-        "rate": 0.0993,
+        "all_mentions": 980,
+        "complaints": 100,
+        "rate": 0.102,
         "by_source": {
           "hn": {
-            "all_mentions": 165,
-            "complaints": 11,
-            "rate": 0.0667
+            "all_mentions": 179,
+            "complaints": 12,
+            "rate": 0.067
           },
           "reddit": {
-            "all_mentions": 117,
-            "complaints": 17,
-            "rate": 0.1453
+            "all_mentions": 801,
+            "complaints": 88,
+            "rate": 0.1099
           }
         }
       },
       "last_week": {
-        "all_mentions": 3866,
-        "complaints": 366,
-        "rate": 0.0947,
+        "all_mentions": 3881,
+        "complaints": 370,
+        "rate": 0.0953,
         "by_source": {
           "hn": {
             "all_mentions": 851,
@@ -75,13 +75,13 @@
             "rate": 0.0952
           },
           "reddit": {
-            "all_mentions": 3015,
-            "complaints": 285,
-            "rate": 0.0945
+            "all_mentions": 3030,
+            "complaints": 289,
+            "rate": 0.0954
           }
         }
       },
-      "delta_pts": 0.5
+      "delta_pts": 0.7
     }
   },
   "trend": {
@@ -568,33 +568,33 @@
       },
       {
         "week": "2026-W47",
-        "all_mentions": 6432,
-        "complaints": 507,
-        "rate": 0.0788
+        "all_mentions": 6441,
+        "complaints": 511,
+        "rate": 0.0793
       },
       {
         "week": "2026-W48",
-        "all_mentions": 5141,
-        "complaints": 447,
-        "rate": 0.0869
+        "all_mentions": 5143,
+        "complaints": 448,
+        "rate": 0.0871
       },
       {
         "week": "2026-W49",
-        "all_mentions": 8531,
-        "complaints": 802,
-        "rate": 0.094
+        "all_mentions": 8538,
+        "complaints": 803,
+        "rate": 0.0941
       },
       {
         "week": "2026-W50",
-        "all_mentions": 5747,
-        "complaints": 519,
-        "rate": 0.0903
+        "all_mentions": 5760,
+        "complaints": 523,
+        "rate": 0.0908
       },
       {
         "week": "2026-W51",
-        "all_mentions": 393,
-        "complaints": 36,
-        "rate": 0.0916
+        "all_mentions": 1061,
+        "complaints": 86,
+        "rate": 0.0811
       }
     ],
     "openai": [
@@ -1080,33 +1080,33 @@
       },
       {
         "week": "2026-W47",
-        "all_mentions": 2694,
-        "complaints": 285,
-        "rate": 0.1058
+        "all_mentions": 2729,
+        "complaints": 290,
+        "rate": 0.1063
       },
       {
         "week": "2026-W48",
-        "all_mentions": 2934,
-        "complaints": 340,
-        "rate": 0.1159
+        "all_mentions": 2948,
+        "complaints": 344,
+        "rate": 0.1167
       },
       {
         "week": "2026-W49",
-        "all_mentions": 5384,
-        "complaints": 562,
-        "rate": 0.1044
+        "all_mentions": 5405,
+        "complaints": 564,
+        "rate": 0.1043
       },
       {
         "week": "2026-W50",
-        "all_mentions": 3866,
-        "complaints": 366,
-        "rate": 0.0947
+        "all_mentions": 3881,
+        "complaints": 370,
+        "rate": 0.0953
       },
       {
         "week": "2026-W51",
-        "all_mentions": 282,
-        "complaints": 28,
-        "rate": 0.0993
+        "all_mentions": 980,
+        "complaints": 100,
+        "rate": 0.102
       }
     ]
   },
@@ -1115,10 +1115,30 @@
       "this_week": [
         {
           "term": "slow",
-          "count": 6
+          "count": 20
         },
         {
           "term": "stupid",
+          "count": 7
+        },
+        {
+          "term": "annoying",
+          "count": 5
+        },
+        {
+          "term": "ridiculous",
+          "count": 5
+        },
+        {
+          "term": "trash",
+          "count": 5
+        },
+        {
+          "term": "forgot",
+          "count": 4
+        },
+        {
+          "term": "frustrating",
           "count": 4
         },
         {
@@ -1126,32 +1146,12 @@
           "count": 4
         },
         {
-          "term": "annoying",
-          "count": 3
-        },
-        {
-          "term": "forgot",
-          "count": 2
-        },
-        {
           "term": "broken",
-          "count": 2
+          "count": 4
         },
         {
-          "term": "nerf",
-          "count": 2
-        },
-        {
-          "term": "invented",
-          "count": 2
-        },
-        {
-          "term": "trash",
-          "count": 2
-        },
-        {
-          "term": "regression",
-          "count": 2
+          "term": "scam",
+          "count": 3
         }
       ]
     },
@@ -1159,43 +1159,43 @@
       "this_week": [
         {
           "term": "slow",
-          "count": 7
-        },
-        {
-          "term": "terrible",
-          "count": 3
-        },
-        {
-          "term": "frustrating",
-          "count": 2
+          "count": 21
         },
         {
           "term": "stupid",
-          "count": 2
-        },
-        {
-          "term": "broken",
-          "count": 2
-        },
-        {
-          "term": "absurd",
-          "count": 2
-        },
-        {
-          "term": "regression",
-          "count": 2
-        },
-        {
-          "term": "lobotomized",
-          "count": 2
-        },
-        {
-          "term": "scam",
-          "count": 2
+          "count": 8
         },
         {
           "term": "annoying",
-          "count": 1
+          "count": 8
+        },
+        {
+          "term": "usage limit",
+          "count": 7
+        },
+        {
+          "term": "frustrating",
+          "count": 6
+        },
+        {
+          "term": "forgot",
+          "count": 6
+        },
+        {
+          "term": "terrible",
+          "count": 5
+        },
+        {
+          "term": "nerf",
+          "count": 4
+        },
+        {
+          "term": "scam",
+          "count": 4
+        },
+        {
+          "term": "useless",
+          "count": 4
         }
       ]
     }
@@ -1524,7 +1524,7 @@
       },
       {
         "week": "2026-W47",
-        "rate": 0.0093
+        "rate": 0.0095
       },
       {
         "week": "2026-W48",
@@ -1536,11 +1536,11 @@
       },
       {
         "week": "2026-W50",
-        "rate": 0.0172
+        "rate": 0.0174
       },
       {
         "week": "2026-W51",
-        "rate": 0.0153
+        "rate": 0.0189
       }
     ],
     "openai": [
@@ -1866,23 +1866,23 @@
       },
       {
         "week": "2026-W47",
-        "rate": 0.0189
+        "rate": 0.0198
       },
       {
         "week": "2026-W48",
-        "rate": 0.0208
+        "rate": 0.021
       },
       {
         "week": "2026-W49",
-        "rate": 0.0145
+        "rate": 0.0144
       },
       {
         "week": "2026-W50",
-        "rate": 0.0199
+        "rate": 0.0201
       },
       {
         "week": "2026-W51",
-        "rate": 0.0106
+        "rate": 0.0204
       }
     ]
   },
