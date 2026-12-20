@@ -2,22 +2,22 @@
   "version": "2.0",
   "schema_version": "v0",
   "classifier_version": "v0",
-  "generated_at": "2026-12-20T16:37:43.639514+00:00",
+  "generated_at": "2026-12-20T23:03:31.368555+00:00",
   "totals": {
-    "all_records": 739144
+    "all_records": 739270
   },
   "summary": {
     "claude": {
       "this_week_label": "2026-W51",
       "this_week": {
-        "all_mentions": 5235,
-        "complaints": 513,
-        "rate": 0.098,
+        "all_mentions": 5251,
+        "complaints": 514,
+        "rate": 0.0979,
         "by_source": {
           "hn": {
-            "all_mentions": 3463,
-            "complaints": 280,
-            "rate": 0.0809
+            "all_mentions": 3479,
+            "complaints": 281,
+            "rate": 0.0808
           },
           "reddit": {
             "all_mentions": 1772,
@@ -48,14 +48,14 @@
     "openai": {
       "this_week_label": "2026-W51",
       "this_week": {
-        "all_mentions": 4006,
-        "complaints": 563,
-        "rate": 0.1405,
+        "all_mentions": 4094,
+        "complaints": 570,
+        "rate": 0.1392,
         "by_source": {
           "hn": {
-            "all_mentions": 1166,
-            "complaints": 111,
-            "rate": 0.0952
+            "all_mentions": 1254,
+            "complaints": 118,
+            "rate": 0.0941
           },
           "reddit": {
             "all_mentions": 2840,
@@ -81,7 +81,7 @@
           }
         }
       },
-      "delta_pts": 4.5
+      "delta_pts": 4.3
     }
   },
   "trend": {
@@ -592,9 +592,9 @@
       },
       {
         "week": "2026-W51",
-        "all_mentions": 5235,
-        "complaints": 513,
-        "rate": 0.098
+        "all_mentions": 5251,
+        "complaints": 514,
+        "rate": 0.0979
       }
     ],
     "openai": [
@@ -1104,9 +1104,9 @@
       },
       {
         "week": "2026-W51",
-        "all_mentions": 4006,
-        "complaints": 563,
-        "rate": 0.1405
+        "all_mentions": 4094,
+        "complaints": 570,
+        "rate": 0.1392
       }
     ]
   },
@@ -1163,7 +1163,7 @@
         },
         {
           "term": "slow",
-          "count": 72
+          "count": 73
         },
         {
           "term": "ridiculous",
@@ -1179,7 +1179,7 @@
         },
         {
           "term": "terrible",
-          "count": 28
+          "count": 29
         },
         {
           "term": "frustrating",
@@ -1882,7 +1882,7 @@
       },
       {
         "week": "2026-W51",
-        "rate": 0.0397
+        "rate": 0.0388
       }
     ]
   },
