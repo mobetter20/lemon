@@ -2,22 +2,22 @@
   "version": "2.0",
   "schema_version": "v0",
   "classifier_version": "v0",
-  "generated_at": "2026-12-21T20:32:25.234139+00:00",
+  "generated_at": "2026-12-22T04:40:56.851445+00:00",
   "totals": {
-    "all_records": 741637
+    "all_records": 742297
   },
   "summary": {
     "claude": {
       "this_week_label": "2026-W52",
       "this_week": {
-        "all_mentions": 1722,
-        "complaints": 185,
-        "rate": 0.1074,
+        "all_mentions": 2091,
+        "complaints": 222,
+        "rate": 0.1062,
         "by_source": {
           "hn": {
-            "all_mentions": 1722,
-            "complaints": 185,
-            "rate": 0.1074
+            "all_mentions": 2091,
+            "complaints": 222,
+            "rate": 0.1062
           }
         }
       },
@@ -38,19 +38,19 @@
           }
         }
       },
-      "delta_pts": 1.0
+      "delta_pts": 0.9
     },
     "openai": {
       "this_week_label": "2026-W52",
       "this_week": {
-        "all_mentions": 421,
-        "complaints": 30,
-        "rate": 0.0713,
+        "all_mentions": 482,
+        "complaints": 34,
+        "rate": 0.0705,
         "by_source": {
           "hn": {
-            "all_mentions": 421,
-            "complaints": 30,
-            "rate": 0.0713
+            "all_mentions": 482,
+            "complaints": 34,
+            "rate": 0.0705
           }
         }
       },
@@ -71,7 +71,7 @@
           }
         }
       },
-      "delta_pts": -6.8
+      "delta_pts": -6.9
     }
   },
   "trend": {
@@ -588,9 +588,9 @@
       },
       {
         "week": "2026-W52",
-        "all_mentions": 1722,
-        "complaints": 185,
-        "rate": 0.1074
+        "all_mentions": 2091,
+        "complaints": 222,
+        "rate": 0.1062
       }
     ],
     "openai": [
@@ -1106,9 +1106,9 @@
       },
       {
         "week": "2026-W52",
-        "all_mentions": 421,
-        "complaints": 30,
-        "rate": 0.0713
+        "all_mentions": 482,
+        "complaints": 34,
+        "rate": 0.0705
       }
     ]
   },
@@ -1117,11 +1117,11 @@
       "this_week": [
         {
           "term": "slow",
-          "count": 48
+          "count": 51
         },
         {
           "term": "nerf",
-          "count": 19
+          "count": 20
         },
         {
           "term": "stupid",
@@ -1129,31 +1129,31 @@
         },
         {
           "term": "broken",
-          "count": 10
+          "count": 13
         },
         {
           "term": "terrible",
-          "count": 10
-        },
-        {
-          "term": "garbage",
-          "count": 9
+          "count": 12
         },
         {
           "term": "tired of",
-          "count": 7
+          "count": 11
         },
         {
-          "term": "annoying",
-          "count": 6
-        },
-        {
-          "term": "ridiculous",
-          "count": 6
+          "term": "garbage",
+          "count": 11
         },
         {
           "term": "downgrade",
-          "count": 5
+          "count": 9
+        },
+        {
+          "term": "annoying",
+          "count": 8
+        },
+        {
+          "term": "worse than",
+          "count": 7
         }
       ]
     },
@@ -1180,7 +1180,15 @@
           "count": 2
         },
         {
+          "term": "garbage",
+          "count": 2
+        },
+        {
           "term": "annoying",
+          "count": 2
+        },
+        {
+          "term": "invented",
           "count": 2
         },
         {
@@ -1189,14 +1197,6 @@
         },
         {
           "term": "refused to",
-          "count": 1
-        },
-        {
-          "term": "hallucination",
-          "count": 1
-        },
-        {
-          "term": "waste of money",
           "count": 1
         }
       ]
@@ -1546,7 +1546,7 @@
       },
       {
         "week": "2026-W52",
-        "rate": 0.0203
+        "rate": 0.0182
       }
     ],
     "openai": [
@@ -1892,7 +1892,7 @@
       },
       {
         "week": "2026-W52",
-        "rate": 0.019
+        "rate": 0.0166
       }
     ]
   },
