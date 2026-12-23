@@ -2,21 +2,21 @@
   "version": "2.0",
   "schema_version": "v0",
   "classifier_version": "v0",
-  "generated_at": "2026-12-22T21:10:04.681607+00:00",
+  "generated_at": "2026-12-23T03:52:41.687405+00:00",
   "totals": {
-    "all_records": 744378
+    "all_records": 744430
   },
   "summary": {
     "claude": {
       "this_week_label": "2026-W52",
       "this_week": {
-        "all_mentions": 3774,
-        "complaints": 370,
+        "all_mentions": 3805,
+        "complaints": 373,
         "rate": 0.098,
         "by_source": {
           "hn": {
-            "all_mentions": 3774,
-            "complaints": 370,
+            "all_mentions": 3805,
+            "complaints": 373,
             "rate": 0.098
           }
         }
@@ -43,14 +43,14 @@
     "openai": {
       "this_week_label": "2026-W52",
       "this_week": {
-        "all_mentions": 731,
-        "complaints": 60,
-        "rate": 0.0821,
+        "all_mentions": 770,
+        "complaints": 63,
+        "rate": 0.0818,
         "by_source": {
           "hn": {
-            "all_mentions": 731,
-            "complaints": 60,
-            "rate": 0.0821
+            "all_mentions": 770,
+            "complaints": 63,
+            "rate": 0.0818
           }
         }
       },
@@ -588,8 +588,8 @@
       },
       {
         "week": "2026-W52",
-        "all_mentions": 3774,
-        "complaints": 370,
+        "all_mentions": 3805,
+        "complaints": 373,
         "rate": 0.098
       }
     ],
@@ -1106,9 +1106,9 @@
       },
       {
         "week": "2026-W52",
-        "all_mentions": 731,
-        "complaints": 60,
-        "rate": 0.0821
+        "all_mentions": 770,
+        "complaints": 63,
+        "rate": 0.0818
       }
     ]
   },
@@ -1161,7 +1161,7 @@
       "this_week": [
         {
           "term": "slow",
-          "count": 6
+          "count": 7
         },
         {
           "term": "nerf",
@@ -1188,15 +1188,15 @@
           "count": 3
         },
         {
+          "term": "invented",
+          "count": 3
+        },
+        {
           "term": "downgrade",
           "count": 2
         },
         {
-          "term": "frustrating",
-          "count": 2
-        },
-        {
-          "term": "garbage",
+          "term": "hallucination",
           "count": 2
         }
       ]
@@ -1892,7 +1892,7 @@
       },
       {
         "week": "2026-W52",
-        "rate": 0.0397
+        "rate": 0.0377
       }
     ]
   },
