@@ -2,21 +2,21 @@
   "version": "2.0",
   "schema_version": "v0",
   "classifier_version": "v0",
-  "generated_at": "2026-12-24T11:03:21.811843+00:00",
+  "generated_at": "2026-12-24T18:00:55.683134+00:00",
   "totals": {
-    "all_records": 745800
+    "all_records": 746136
   },
   "summary": {
     "claude": {
       "this_week_label": "2026-W52",
       "this_week": {
-        "all_mentions": 4882,
-        "complaints": 476,
+        "all_mentions": 4892,
+        "complaints": 477,
         "rate": 0.0975,
         "by_source": {
           "hn": {
-            "all_mentions": 4882,
-            "complaints": 476,
+            "all_mentions": 4892,
+            "complaints": 477,
             "rate": 0.0975
           }
         }
@@ -43,14 +43,14 @@
     "openai": {
       "this_week_label": "2026-W52",
       "this_week": {
-        "all_mentions": 1081,
-        "complaints": 98,
-        "rate": 0.0907,
+        "all_mentions": 1272,
+        "complaints": 115,
+        "rate": 0.0904,
         "by_source": {
           "hn": {
-            "all_mentions": 1081,
-            "complaints": 98,
-            "rate": 0.0907
+            "all_mentions": 1272,
+            "complaints": 115,
+            "rate": 0.0904
           }
         }
       },
@@ -71,7 +71,7 @@
           }
         }
       },
-      "delta_pts": -4.8
+      "delta_pts": -4.9
     }
   },
   "trend": {
@@ -588,8 +588,8 @@
       },
       {
         "week": "2026-W52",
-        "all_mentions": 4882,
-        "complaints": 476,
+        "all_mentions": 4892,
+        "complaints": 477,
         "rate": 0.0975
       }
     ],
@@ -1106,9 +1106,9 @@
       },
       {
         "week": "2026-W52",
-        "all_mentions": 1081,
-        "complaints": 98,
-        "rate": 0.0907
+        "all_mentions": 1272,
+        "complaints": 115,
+        "rate": 0.0904
       }
     ]
   },
@@ -1161,7 +1161,7 @@
       "this_week": [
         {
           "term": "slow",
-          "count": 15
+          "count": 19
         },
         {
           "term": "nerf",
@@ -1181,23 +1181,23 @@
         },
         {
           "term": "lazy",
-          "count": 5
+          "count": 6
         },
         {
           "term": "annoying",
+          "count": 5
+        },
+        {
+          "term": "frustrating",
+          "count": 4
+        },
+        {
+          "term": "terrible",
           "count": 4
         },
         {
           "term": "absurd",
           "count": 4
-        },
-        {
-          "term": "tired of",
-          "count": 4
-        },
-        {
-          "term": "invented",
-          "count": 3
         }
       ]
     }
@@ -1546,7 +1546,7 @@
       },
       {
         "week": "2026-W52",
-        "rate": 0.0279
+        "rate": 0.0282
       }
     ],
     "openai": [
@@ -1892,7 +1892,7 @@
       },
       {
         "week": "2026-W52",
-        "rate": 0.0333
+        "rate": 0.0322
       }
     ]
   },
