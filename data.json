@@ -2,22 +2,22 @@
   "version": "2.0",
   "schema_version": "v0",
   "classifier_version": "v0",
-  "generated_at": "2026-12-25T03:42:16.272309+00:00",
+  "generated_at": "2026-12-25T11:13:33.655603+00:00",
   "totals": {
-    "all_records": 746458
+    "all_records": 746696
   },
   "summary": {
     "claude": {
       "this_week_label": "2026-W52",
       "this_week": {
-        "all_mentions": 5025,
-        "complaints": 496,
-        "rate": 0.0987,
+        "all_mentions": 5243,
+        "complaints": 512,
+        "rate": 0.0977,
         "by_source": {
           "hn": {
-            "all_mentions": 5025,
-            "complaints": 496,
-            "rate": 0.0987
+            "all_mentions": 5243,
+            "complaints": 512,
+            "rate": 0.0977
           }
         }
       },
@@ -38,19 +38,19 @@
           }
         }
       },
-      "delta_pts": 0.1
+      "delta_pts": 0.0
     },
     "openai": {
       "this_week_label": "2026-W52",
       "this_week": {
-        "all_mentions": 1449,
-        "complaints": 129,
-        "rate": 0.089,
+        "all_mentions": 1456,
+        "complaints": 131,
+        "rate": 0.09,
         "by_source": {
           "hn": {
-            "all_mentions": 1449,
-            "complaints": 129,
-            "rate": 0.089
+            "all_mentions": 1456,
+            "complaints": 131,
+            "rate": 0.09
           }
         }
       },
@@ -71,7 +71,7 @@
           }
         }
       },
-      "delta_pts": -5.0
+      "delta_pts": -4.9
     }
   },
   "trend": {
@@ -588,9 +588,9 @@
       },
       {
         "week": "2026-W52",
-        "all_mentions": 5025,
-        "complaints": 496,
-        "rate": 0.0987
+        "all_mentions": 5243,
+        "complaints": 512,
+        "rate": 0.0977
       }
     ],
     "openai": [
@@ -1106,9 +1106,9 @@
       },
       {
         "week": "2026-W52",
-        "all_mentions": 1449,
-        "complaints": 129,
-        "rate": 0.089
+        "all_mentions": 1456,
+        "complaints": 131,
+        "rate": 0.09
       }
     ]
   },
@@ -1125,19 +1125,19 @@
         },
         {
           "term": "stupid",
-          "count": 34
+          "count": 35
         },
         {
           "term": "terrible",
-          "count": 28
+          "count": 30
         },
         {
           "term": "useless",
-          "count": 28
+          "count": 29
         },
         {
           "term": "ridiculous",
-          "count": 23
+          "count": 24
         },
         {
           "term": "broken",
@@ -1148,12 +1148,12 @@
           "count": 22
         },
         {
-          "term": "refund",
+          "term": "downgrade",
           "count": 19
         },
         {
           "term": "refuses to",
-          "count": 18
+          "count": 19
         }
       ]
     },
@@ -1192,12 +1192,12 @@
           "count": 6
         },
         {
-          "term": "refuses to",
+          "term": "terrible",
           "count": 5
         },
         {
-          "term": "frustrating",
-          "count": 4
+          "term": "refuses to",
+          "count": 5
         }
       ]
     }
@@ -1546,7 +1546,7 @@
       },
       {
         "week": "2026-W52",
-        "rate": 0.0281
+        "rate": 0.0275
       }
     ],
     "openai": [
@@ -1892,7 +1892,7 @@
       },
       {
         "week": "2026-W52",
-        "rate": 0.0297
+        "rate": 0.0295
       }
     ]
   },
