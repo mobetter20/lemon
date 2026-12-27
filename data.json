@@ -2,22 +2,22 @@
   "version": "2.0",
   "schema_version": "v0",
   "classifier_version": "v0",
-  "generated_at": "2026-12-27T10:48:18.980414+00:00",
+  "generated_at": "2026-12-27T17:35:48.934860+00:00",
   "totals": {
-    "all_records": 748044
+    "all_records": 748074
   },
   "summary": {
     "claude": {
       "this_week_label": "2026-W52",
       "this_week": {
-        "all_mentions": 5915,
+        "all_mentions": 5924,
         "complaints": 571,
-        "rate": 0.0965,
+        "rate": 0.0964,
         "by_source": {
           "hn": {
-            "all_mentions": 5915,
+            "all_mentions": 5924,
             "complaints": 571,
-            "rate": 0.0965
+            "rate": 0.0964
           }
         }
       },
@@ -43,14 +43,14 @@
     "openai": {
       "this_week_label": "2026-W52",
       "this_week": {
-        "all_mentions": 1562,
+        "all_mentions": 1567,
         "complaints": 141,
-        "rate": 0.0903,
+        "rate": 0.09,
         "by_source": {
           "hn": {
-            "all_mentions": 1562,
+            "all_mentions": 1567,
             "complaints": 141,
-            "rate": 0.0903
+            "rate": 0.09
           }
         }
       },
@@ -588,9 +588,9 @@
       },
       {
         "week": "2026-W52",
-        "all_mentions": 5915,
+        "all_mentions": 5924,
         "complaints": 571,
-        "rate": 0.0965
+        "rate": 0.0964
       }
     ],
     "openai": [
@@ -1106,9 +1106,9 @@
       },
       {
         "week": "2026-W52",
-        "all_mentions": 1562,
+        "all_mentions": 1567,
         "complaints": 141,
-        "rate": 0.0903
+        "rate": 0.09
       }
     ]
   },
@@ -1892,7 +1892,7 @@
       },
       {
         "week": "2026-W52",
-        "rate": 0.0275
+        "rate": 0.0274
       }
     ]
   },
