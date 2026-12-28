@@ -2,22 +2,22 @@
   "version": "2.0",
   "schema_version": "v0",
   "classifier_version": "v0",
-  "generated_at": "2026-12-28T03:43:07.081698+00:00",
+  "generated_at": "2026-12-28T12:37:56.954906+00:00",
   "totals": {
-    "all_records": 748530
+    "all_records": 748622
   },
   "summary": {
     "claude": {
       "this_week_label": "2026-W53",
       "this_week": {
-        "all_mentions": 244,
-        "complaints": 20,
-        "rate": 0.082,
+        "all_mentions": 336,
+        "complaints": 23,
+        "rate": 0.0685,
         "by_source": {
           "hn": {
-            "all_mentions": 244,
-            "complaints": 20,
-            "rate": 0.082
+            "all_mentions": 336,
+            "complaints": 23,
+            "rate": 0.0685
           }
         }
       },
@@ -33,7 +33,7 @@
           }
         }
       },
-      "delta_pts": -1.5
+      "delta_pts": -2.8
     },
     "openai": {
       "this_week_label": "2026-W53",
@@ -584,9 +584,9 @@
       },
       {
         "week": "2026-W53",
-        "all_mentions": 244,
-        "complaints": 20,
-        "rate": 0.082
+        "all_mentions": 336,
+        "complaints": 23,
+        "rate": 0.0685
       }
     ],
     "openai": [
@@ -1122,6 +1122,10 @@
           "count": 3
         },
         {
+          "term": "absurd",
+          "count": 3
+        },
+        {
           "term": "tired of",
           "count": 2
         },
@@ -1130,11 +1134,11 @@
           "count": 2
         },
         {
-          "term": "absurd",
+          "term": "slow",
           "count": 2
         },
         {
-          "term": "slow",
+          "term": "worse than",
           "count": 2
         },
         {
@@ -1151,10 +1155,6 @@
         },
         {
           "term": "scam",
-          "count": 1
-        },
-        {
-          "term": "usage limit",
           "count": 1
         }
       ]
@@ -1516,7 +1516,7 @@
       },
       {
         "week": "2026-W53",
-        "rate": 0.0041
+        "rate": 0.006
       }
     ],
     "openai": [
